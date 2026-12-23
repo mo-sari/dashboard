@@ -186,7 +186,7 @@ auth:
 api:
   role: api
   image:
-    repository: /kubernetesui/dashboard-api
+    repository: kubernetesui/dashboard-api
     tag: 1.14.0
   scaling:
     replicas: 1
